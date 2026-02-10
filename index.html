@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>UGO vs FRAYAS</title>
+  <meta name="description" content="Arcade Paw3r: Ugo vs Frayas 🦍🧢" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="hud">
+    <div class="logo">PAW3R ARCADE</div>
+    <div class="stats">
+      <div>Score: <span id="score">0</span></div>
+      <div>Lives: <span id="lives">3</span></div>
+      <button id="mute" class="chip" type="button">🔊</button>
+    </div>
+  </header>
+
+  <main class="stage">
+    <canvas id="c" width="540" height="900" aria-label="Juego Paw3r"></canvas>
+
+    <div class="overlay" id="overlay">
+      <h1>UGO vs FRAYAS 🦍🧢</h1>
+      <p>Sube hasta arriba. Evita las frayas.</p>
+      <div class="row">
+        <button id="play" class="btn">JUGAR</button>
+        <button id="how" class="btn btn2">CÓMO SE JUEGA</button>
+      </div>
+      <p class="tiny" id="tips">
+        PC: ← → mover, ↑/Espacio saltar. <br/>
+        Móvil: usa los botones abajo.
+      </p>
+      <p class="tiny">Pro tip: el NO no existe aquí 😈</p>
+    </div>
+
+    <div class="touch" id="touch">
+      <button class="tbtn" id="left" aria-label="Izquierda">◀</button>
+      <button class="tbtn" id="right" aria-label="Derecha">▶</button>
+      <button class="tbtn jump" id="jump" aria-label="Saltar">⤒</button>
+    </div>
+  </main>
+
+  <script src="./game.js"></script>
+</body>
+</html>
